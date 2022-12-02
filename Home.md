@@ -1,6 +1,6 @@
 Welcome to the AdventOfCode2022 wiki!
 
-This year I will be using the Advent of Code problems as a coding exercise to practice solving problems using LabVIEW. All problems will be included in a single project and as I have done in previous years, there will be a few shared elements between days, mainly to handle the problem input.
+This year I will be using the [Advent of Code 2022](https://adventofcode.com/2022) as a coding exercise to practice solving problems using LabVIEW. All problems will be included in a single project and as I have done in previous years, there will be a few shared elements between days, mainly to handle the problem input.
 
 This is how I have progressed:
 
