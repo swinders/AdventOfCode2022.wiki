@@ -1,0 +1,8 @@
+Welcome to the AdventOfCode2022 wiki!
+
+This year I will be using the Advent of Code problems as a coding exercise to practice solving problems using LabVIEW. All problems will be included in a single project and as I have done in previous years, there will be a few shared elements between days, mainly to handle the problem input.
+
+This is how I have progressed:
+
+* Day 1 - Calorie Counting ** (Stats - Part 1: 00:23:02 #8701, Part 2: 00:40:30 #9971)
+* Day 2 - Rock Paper Scissors ** (Stats - Part 1: 01:38:20 #21272, Part 2: 01:54:30 #20531)
