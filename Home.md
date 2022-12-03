@@ -6,3 +6,4 @@ This is how I have progressed:
 
 * Day 1 - Calorie Counting ** (Stats - Part 1: 00:23:02 #8701, Part 2: 00:40:30 #9971)
 * Day 2 - Rock Paper Scissors ** (Stats - Part 1: 01:38:20 #21272, Part 2: 01:54:30 #20531)
+* Day 3 - Rucksack Reorganization ** (Stats - Part 1: 00:37:48 #11748, Part 2: 00:49:57 #10619)
