@@ -10,3 +10,4 @@ This is how I have progressed:
 * Day 4 - Camp Cleanup ** (Stats - Part 1: 00:49:43  #14706, Part 2: 01:16:47  #16188)
 * Day 5 - Supply Stacks ** (Stats - Part 1: 01:32:08  #15317, Part 2: 01:42:36  #15020)
 * Day 6 - Tuning Trouble ** (Stats - Part 1: 00:26:37  #13385, Part 2: 00:45:36  #15859)
+* Day 7 - No Space Left On Device ** (Stats - Part 1: 01:18:24 #7964, Part 2: 01:31:50 #7884)  
